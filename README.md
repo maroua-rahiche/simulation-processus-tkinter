@@ -72,7 +72,7 @@ I'm currently expanding my knowledge in Cloud Computing and Cybersecurity while 
 ## 🤝 Let's Connect
 
 - 💼 LinkedIn: [Your LinkedIn URL](https://www.linkedin.com/)
-- 📧 Email: [m_rahiche@enstcip.edu.dz]
+- 📧 Email: [m_rahiche@ensticp.edu.dz]
 - 💬 Discord: [My Discord](https://discord.gg/maroua2_0_0_5_00286)
 
 
